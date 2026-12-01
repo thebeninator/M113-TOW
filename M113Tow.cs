@@ -1,20 +1,20 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using GHPC.State;
-using GHPC.Vehicle;
-using MelonLoader;
-using GHPC.Utility;
-using UnityEngine;
-using GHPC.Weapons;
-using GHPC.Equipment.Optics;
 using GHPC;
+using GHPC.Camera;
 using GHPC.Crew;
 using GHPC.Effects;
-using GHPC.Camera;
-using GHPC.Weaponry;
-using ModUtil;
+using GHPC.Equipment.Optics;
 using GHPC.Player;
+using GHPC.State;
+using GHPC.Utility;
+using GHPC.Vehicle;
+using GHPC.Weaponry;
+using GHPC.Weapons;
+using MelonLoader;
+using ModUtil;
+using UnityEngine;
 using VanillaAssetUtil.AssetUtil;
 
 namespace M113Tow
@@ -159,7 +159,7 @@ namespace M113Tow
             //elev_armor_late_follow.transform.Find("TOOOOOOOOOB").GetComponent<UniformArmor>().Unit = vic;
 
             LateFollowTarget hull_late_follower = vic.GetComponent<LateFollowTarget>();
-            LateFollow hull_armor_follow = hull_late_follower._lateFollowers[0].name == "HULL ARMOR" ? hull_late_follower._lateFollowers[0] : hull_late_follower._lateFollowers[1];
+            LateFollow hull_armor_follow = hull_late_follower._lateFollowers[0];
             GameObject ammo_box = hull_armor_follow.transform.Find("HULL AAR").Find("spare ammo").gameObject;
             ammo_box.GetComponent<UniformArmor>()._name = "spare TOW missiles";
             ammo_box.GetComponent<FlammableItem>()._explosive = true;

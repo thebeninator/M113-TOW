@@ -1,16 +1,16 @@
-﻿using System.Linq;
-using MelonLoader;
-using UnityEngine;
-using GHPC.State;
-using System.Collections;
+﻿using System.Collections;
+using System.Linq;
 using GHPC.Audio;
-using GHPC.Player;
 using GHPC.Camera;
+using GHPC.Player;
+using GHPC.State;
 using GHPC.Vehicle;
-using ModUtil;
 using M113Tow;
+using MelonLoader;
+using ModUtil;
+using UnityEngine;
 
-[assembly: MelonInfo(typeof(Mod), "M113 TOW", "1.0.4E", "ATLAS")]
+[assembly: MelonInfo(typeof(Mod), "M113 TOW", "1.0.4F", "ATLAS")]
 [assembly: MelonGame("Radian Simulations LLC", "GHPC")]
 
 namespace M113Tow
